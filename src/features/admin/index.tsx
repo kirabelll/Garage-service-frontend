@@ -31,6 +31,8 @@ export default function AdminPage() {
   const [supplier, setSupplier] = useState('AutoParts Ethiopia')
   const [error, setError] = useState('')
 
+  const reportsReadyForReview = mockInspections.filter((inspection) => inspection.sentToAdmin).length
+
   useEffect(() => {
     if (!auth.user || !auth.accessToken) {
       navigate({ to: '/sign-in' })
@@ -106,6 +108,15 @@ export default function AdminPage() {
               <div>
                 <p className="text-sm text-muted-foreground">Inspections</p>
                 <p className="text-xl font-semibold">{mockInspections.length}</p>
+              </div>
+            </div>
+          </Card>
+          <Card className="p-4">
+            <div className="flex items-center gap-3">
+              <IconSearch className="h-6 w-6 text-violet-600" />
+              <div>
+                <p className="text-sm text-muted-foreground">Reports sent by inspector</p>
+                <p className="text-xl font-semibold">{reportsReadyForReview}</p>
               </div>
             </div>
           </Card>

@@ -93,6 +93,7 @@ export interface Inspection {
   totalEstimate: number
   createdAt: string
   completedAt?: string
+  sentToAdmin?: boolean
 }
 
 export interface QuotationItem {
@@ -432,6 +433,7 @@ export const mockInspections: Inspection[] = [
     inspectorId: 't3',
     inspectorName: 'Henok Assefa',
     status: 'in_progress',
+    sentToAdmin: false,
     findings: [
       {
         id: 'f1',
@@ -472,6 +474,7 @@ export const mockInspections: Inspection[] = [
     inspectorId: 't1',
     inspectorName: 'Biruk Tesfaye',
     status: 'completed',
+    sentToAdmin: true,
     findings: [
       {
         id: 'f3',
