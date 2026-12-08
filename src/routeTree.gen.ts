@@ -26,11 +26,32 @@ import { Route as ClerkAuthenticatedRouteRouteImport } from './routes/clerk/_aut
 import { Route as ClerkauthRouteRouteImport } from './routes/clerk/(auth)/route'
 import { Route as AuthenticatedSettingsRouteRouteImport } from './routes/_authenticated/settings/route'
 import { Route as AuthenticatedUsersIndexRouteImport } from './routes/_authenticated/users/index'
+import { Route as AuthenticatedTermsAndConditionsIndexRouteImport } from './routes/_authenticated/terms-and-conditions/index'
+import { Route as AuthenticatedTeamsIndexRouteImport } from './routes/_authenticated/teams/index'
 import { Route as AuthenticatedTasksIndexRouteImport } from './routes/_authenticated/tasks/index'
+import { Route as AuthenticatedStocksIndexRouteImport } from './routes/_authenticated/stocks/index'
 import { Route as AuthenticatedSettingsIndexRouteImport } from './routes/_authenticated/settings/index'
+import { Route as AuthenticatedSaasIndexRouteImport } from './routes/_authenticated/saas/index'
+import { Route as AuthenticatedProfileIndexRouteImport } from './routes/_authenticated/profile/index'
+import { Route as AuthenticatedPricingTablesIndexRouteImport } from './routes/_authenticated/pricing-tables/index'
+import { Route as AuthenticatedMarketingIndexRouteImport } from './routes/_authenticated/marketing/index'
+import { Route as AuthenticatedManageTeamIndexRouteImport } from './routes/_authenticated/manage-team/index'
+import { Route as AuthenticatedMaintenanceIndexRouteImport } from './routes/_authenticated/maintenance/index'
+import { Route as AuthenticatedMailSuccessIndexRouteImport } from './routes/_authenticated/mail-success/index'
 import { Route as AuthenticatedHelpCenterIndexRouteImport } from './routes/_authenticated/help-center/index'
+import { Route as AuthenticatedFormLayoutsIndexRouteImport } from './routes/_authenticated/form-layouts/index'
+import { Route as AuthenticatedFormElementsIndexRouteImport } from './routes/_authenticated/form-elements/index'
+import { Route as AuthenticatedFileManagerIndexRouteImport } from './routes/_authenticated/file-manager/index'
+import { Route as AuthenticatedEmailIndexRouteImport } from './routes/_authenticated/email/index'
+import { Route as AuthenticatedCrmIndexRouteImport } from './routes/_authenticated/crm/index'
+import { Route as AuthenticatedConnectedAppsIndexRouteImport } from './routes/_authenticated/connected-apps/index'
+import { Route as AuthenticatedComingSoonIndexRouteImport } from './routes/_authenticated/coming-soon/index'
 import { Route as AuthenticatedChatsIndexRouteImport } from './routes/_authenticated/chats/index'
+import { Route as AuthenticatedCalendarIndexRouteImport } from './routes/_authenticated/calendar/index'
+import { Route as AuthenticatedBillingAndPlanIndexRouteImport } from './routes/_authenticated/billing-and-plan/index'
 import { Route as AuthenticatedAppsIndexRouteImport } from './routes/_authenticated/apps/index'
+import { Route as AuthenticatedAnalyticsIndexRouteImport } from './routes/_authenticated/analytics/index'
+import { Route as AuthenticatedAiIndexRouteImport } from './routes/_authenticated/ai/index'
 import { Route as ClerkAuthenticatedUserManagementRouteImport } from './routes/clerk/_authenticated/user-management'
 import { Route as ClerkauthSignUpRouteImport } from './routes/clerk/(auth)/sign-up'
 import { Route as ClerkauthSignInRouteImport } from './routes/clerk/(auth)/sign-in'
@@ -38,6 +59,30 @@ import { Route as AuthenticatedSettingsNotificationsRouteImport } from './routes
 import { Route as AuthenticatedSettingsDisplayRouteImport } from './routes/_authenticated/settings/display'
 import { Route as AuthenticatedSettingsAppearanceRouteImport } from './routes/_authenticated/settings/appearance'
 import { Route as AuthenticatedSettingsAccountRouteImport } from './routes/_authenticated/settings/account'
+import { Route as AuthenticatedUiElementsTooltipsIndexRouteImport } from './routes/_authenticated/ui-elements/tooltips/index'
+import { Route as AuthenticatedUiElementsTabsIndexRouteImport } from './routes/_authenticated/ui-elements/tabs/index'
+import { Route as AuthenticatedUiElementsProgressIndexRouteImport } from './routes/_authenticated/ui-elements/progress/index'
+import { Route as AuthenticatedUiElementsPopoversIndexRouteImport } from './routes/_authenticated/ui-elements/popovers/index'
+import { Route as AuthenticatedUiElementsPaginationIndexRouteImport } from './routes/_authenticated/ui-elements/pagination/index'
+import { Route as AuthenticatedUiElementsDropdownsIndexRouteImport } from './routes/_authenticated/ui-elements/dropdowns/index'
+import { Route as AuthenticatedUiElementsDialogsIndexRouteImport } from './routes/_authenticated/ui-elements/dialogs/index'
+import { Route as AuthenticatedUiElementsCarouselIndexRouteImport } from './routes/_authenticated/ui-elements/carousel/index'
+import { Route as AuthenticatedUiElementsCardsIndexRouteImport } from './routes/_authenticated/ui-elements/cards/index'
+import { Route as AuthenticatedUiElementsButtonsIndexRouteImport } from './routes/_authenticated/ui-elements/buttons/index'
+import { Route as AuthenticatedUiElementsBreadcrumbsIndexRouteImport } from './routes/_authenticated/ui-elements/breadcrumbs/index'
+import { Route as AuthenticatedUiElementsBadgesIndexRouteImport } from './routes/_authenticated/ui-elements/badges/index'
+import { Route as AuthenticatedUiElementsAvatarsIndexRouteImport } from './routes/_authenticated/ui-elements/avatars/index'
+import { Route as AuthenticatedUiElementsAlertsIndexRouteImport } from './routes/_authenticated/ui-elements/alerts/index'
+import { Route as AuthenticatedUiElementsAccordionIndexRouteImport } from './routes/_authenticated/ui-elements/accordion/index'
+import { Route as AuthenticatedTaskListIndexRouteImport } from './routes/_authenticated/task/list/index'
+import { Route as AuthenticatedTaskKanbanIndexRouteImport } from './routes/_authenticated/task/kanban/index'
+import { Route as AuthenticatedTablesDataTablesIndexRouteImport } from './routes/_authenticated/tables/data-tables/index'
+import { Route as AuthenticatedTablesBasicTablesIndexRouteImport } from './routes/_authenticated/tables/basic-tables/index'
+import { Route as AuthenticatedInvoicePaymentIndexRouteImport } from './routes/_authenticated/invoice/payment/index'
+import { Route as AuthenticatedInvoiceBusinessIndexRouteImport } from './routes/_authenticated/invoice/business/index'
+import { Route as AuthenticatedChartsPieChartsIndexRouteImport } from './routes/_authenticated/charts/pie-charts/index'
+import { Route as AuthenticatedChartsLineChartsIndexRouteImport } from './routes/_authenticated/charts/line-charts/index'
+import { Route as AuthenticatedChartsBarChartsIndexRouteImport } from './routes/_authenticated/charts/bar-charts/index'
 
 const ClerkRouteRoute = ClerkRouteRouteImport.update({
   id: '/clerk',
@@ -122,16 +167,74 @@ const AuthenticatedUsersIndexRoute = AuthenticatedUsersIndexRouteImport.update({
   path: '/users/',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const AuthenticatedTermsAndConditionsIndexRoute =
+  AuthenticatedTermsAndConditionsIndexRouteImport.update({
+    id: '/terms-and-conditions/',
+    path: '/terms-and-conditions/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedTeamsIndexRoute = AuthenticatedTeamsIndexRouteImport.update({
+  id: '/teams/',
+  path: '/teams/',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 const AuthenticatedTasksIndexRoute = AuthenticatedTasksIndexRouteImport.update({
   id: '/tasks/',
   path: '/tasks/',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const AuthenticatedStocksIndexRoute =
+  AuthenticatedStocksIndexRouteImport.update({
+    id: '/stocks/',
+    path: '/stocks/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
 const AuthenticatedSettingsIndexRoute =
   AuthenticatedSettingsIndexRouteImport.update({
     id: '/',
     path: '/',
     getParentRoute: () => AuthenticatedSettingsRouteRoute,
+  } as any)
+const AuthenticatedSaasIndexRoute = AuthenticatedSaasIndexRouteImport.update({
+  id: '/saas/',
+  path: '/saas/',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedProfileIndexRoute =
+  AuthenticatedProfileIndexRouteImport.update({
+    id: '/profile/',
+    path: '/profile/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedPricingTablesIndexRoute =
+  AuthenticatedPricingTablesIndexRouteImport.update({
+    id: '/pricing-tables/',
+    path: '/pricing-tables/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedMarketingIndexRoute =
+  AuthenticatedMarketingIndexRouteImport.update({
+    id: '/marketing/',
+    path: '/marketing/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedManageTeamIndexRoute =
+  AuthenticatedManageTeamIndexRouteImport.update({
+    id: '/manage-team/',
+    path: '/manage-team/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedMaintenanceIndexRoute =
+  AuthenticatedMaintenanceIndexRouteImport.update({
+    id: '/maintenance/',
+    path: '/maintenance/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedMailSuccessIndexRoute =
+  AuthenticatedMailSuccessIndexRouteImport.update({
+    id: '/mail-success/',
+    path: '/mail-success/',
+    getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
 const AuthenticatedHelpCenterIndexRoute =
   AuthenticatedHelpCenterIndexRouteImport.update({
@@ -139,14 +242,77 @@ const AuthenticatedHelpCenterIndexRoute =
     path: '/help-center/',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
+const AuthenticatedFormLayoutsIndexRoute =
+  AuthenticatedFormLayoutsIndexRouteImport.update({
+    id: '/form-layouts/',
+    path: '/form-layouts/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedFormElementsIndexRoute =
+  AuthenticatedFormElementsIndexRouteImport.update({
+    id: '/form-elements/',
+    path: '/form-elements/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedFileManagerIndexRoute =
+  AuthenticatedFileManagerIndexRouteImport.update({
+    id: '/file-manager/',
+    path: '/file-manager/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedEmailIndexRoute = AuthenticatedEmailIndexRouteImport.update({
+  id: '/email/',
+  path: '/email/',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedCrmIndexRoute = AuthenticatedCrmIndexRouteImport.update({
+  id: '/crm/',
+  path: '/crm/',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedConnectedAppsIndexRoute =
+  AuthenticatedConnectedAppsIndexRouteImport.update({
+    id: '/connected-apps/',
+    path: '/connected-apps/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedComingSoonIndexRoute =
+  AuthenticatedComingSoonIndexRouteImport.update({
+    id: '/coming-soon/',
+    path: '/coming-soon/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
 const AuthenticatedChatsIndexRoute = AuthenticatedChatsIndexRouteImport.update({
   id: '/chats/',
   path: '/chats/',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
+const AuthenticatedCalendarIndexRoute =
+  AuthenticatedCalendarIndexRouteImport.update({
+    id: '/calendar/',
+    path: '/calendar/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedBillingAndPlanIndexRoute =
+  AuthenticatedBillingAndPlanIndexRouteImport.update({
+    id: '/billing-and-plan/',
+    path: '/billing-and-plan/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
 const AuthenticatedAppsIndexRoute = AuthenticatedAppsIndexRouteImport.update({
   id: '/apps/',
   path: '/apps/',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedAnalyticsIndexRoute =
+  AuthenticatedAnalyticsIndexRouteImport.update({
+    id: '/analytics/',
+    path: '/analytics/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedAiIndexRoute = AuthenticatedAiIndexRouteImport.update({
+  id: '/ai/',
+  path: '/ai/',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 const ClerkAuthenticatedUserManagementRoute =
@@ -189,6 +355,150 @@ const AuthenticatedSettingsAccountRoute =
     path: '/account',
     getParentRoute: () => AuthenticatedSettingsRouteRoute,
   } as any)
+const AuthenticatedUiElementsTooltipsIndexRoute =
+  AuthenticatedUiElementsTooltipsIndexRouteImport.update({
+    id: '/ui-elements/tooltips/',
+    path: '/ui-elements/tooltips/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsTabsIndexRoute =
+  AuthenticatedUiElementsTabsIndexRouteImport.update({
+    id: '/ui-elements/tabs/',
+    path: '/ui-elements/tabs/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsProgressIndexRoute =
+  AuthenticatedUiElementsProgressIndexRouteImport.update({
+    id: '/ui-elements/progress/',
+    path: '/ui-elements/progress/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsPopoversIndexRoute =
+  AuthenticatedUiElementsPopoversIndexRouteImport.update({
+    id: '/ui-elements/popovers/',
+    path: '/ui-elements/popovers/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsPaginationIndexRoute =
+  AuthenticatedUiElementsPaginationIndexRouteImport.update({
+    id: '/ui-elements/pagination/',
+    path: '/ui-elements/pagination/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsDropdownsIndexRoute =
+  AuthenticatedUiElementsDropdownsIndexRouteImport.update({
+    id: '/ui-elements/dropdowns/',
+    path: '/ui-elements/dropdowns/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsDialogsIndexRoute =
+  AuthenticatedUiElementsDialogsIndexRouteImport.update({
+    id: '/ui-elements/dialogs/',
+    path: '/ui-elements/dialogs/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsCarouselIndexRoute =
+  AuthenticatedUiElementsCarouselIndexRouteImport.update({
+    id: '/ui-elements/carousel/',
+    path: '/ui-elements/carousel/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsCardsIndexRoute =
+  AuthenticatedUiElementsCardsIndexRouteImport.update({
+    id: '/ui-elements/cards/',
+    path: '/ui-elements/cards/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsButtonsIndexRoute =
+  AuthenticatedUiElementsButtonsIndexRouteImport.update({
+    id: '/ui-elements/buttons/',
+    path: '/ui-elements/buttons/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsBreadcrumbsIndexRoute =
+  AuthenticatedUiElementsBreadcrumbsIndexRouteImport.update({
+    id: '/ui-elements/breadcrumbs/',
+    path: '/ui-elements/breadcrumbs/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsBadgesIndexRoute =
+  AuthenticatedUiElementsBadgesIndexRouteImport.update({
+    id: '/ui-elements/badges/',
+    path: '/ui-elements/badges/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsAvatarsIndexRoute =
+  AuthenticatedUiElementsAvatarsIndexRouteImport.update({
+    id: '/ui-elements/avatars/',
+    path: '/ui-elements/avatars/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsAlertsIndexRoute =
+  AuthenticatedUiElementsAlertsIndexRouteImport.update({
+    id: '/ui-elements/alerts/',
+    path: '/ui-elements/alerts/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUiElementsAccordionIndexRoute =
+  AuthenticatedUiElementsAccordionIndexRouteImport.update({
+    id: '/ui-elements/accordion/',
+    path: '/ui-elements/accordion/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedTaskListIndexRoute =
+  AuthenticatedTaskListIndexRouteImport.update({
+    id: '/task/list/',
+    path: '/task/list/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedTaskKanbanIndexRoute =
+  AuthenticatedTaskKanbanIndexRouteImport.update({
+    id: '/task/kanban/',
+    path: '/task/kanban/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedTablesDataTablesIndexRoute =
+  AuthenticatedTablesDataTablesIndexRouteImport.update({
+    id: '/tables/data-tables/',
+    path: '/tables/data-tables/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedTablesBasicTablesIndexRoute =
+  AuthenticatedTablesBasicTablesIndexRouteImport.update({
+    id: '/tables/basic-tables/',
+    path: '/tables/basic-tables/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedInvoicePaymentIndexRoute =
+  AuthenticatedInvoicePaymentIndexRouteImport.update({
+    id: '/invoice/payment/',
+    path: '/invoice/payment/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedInvoiceBusinessIndexRoute =
+  AuthenticatedInvoiceBusinessIndexRouteImport.update({
+    id: '/invoice/business/',
+    path: '/invoice/business/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedChartsPieChartsIndexRoute =
+  AuthenticatedChartsPieChartsIndexRouteImport.update({
+    id: '/charts/pie-charts/',
+    path: '/charts/pie-charts/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedChartsLineChartsIndexRoute =
+  AuthenticatedChartsLineChartsIndexRouteImport.update({
+    id: '/charts/line-charts/',
+    path: '/charts/line-charts/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedChartsBarChartsIndexRoute =
+  AuthenticatedChartsBarChartsIndexRouteImport.update({
+    id: '/charts/bar-charts/',
+    path: '/charts/bar-charts/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/clerk': typeof ClerkAuthenticatedRouteRouteWithChildren
@@ -212,12 +522,57 @@ export interface FileRoutesByFullPath {
   '/clerk/sign-in': typeof ClerkauthSignInRoute
   '/clerk/sign-up': typeof ClerkauthSignUpRoute
   '/clerk/user-management': typeof ClerkAuthenticatedUserManagementRoute
+  '/ai': typeof AuthenticatedAiIndexRoute
+  '/analytics': typeof AuthenticatedAnalyticsIndexRoute
   '/apps': typeof AuthenticatedAppsIndexRoute
+  '/billing-and-plan': typeof AuthenticatedBillingAndPlanIndexRoute
+  '/calendar': typeof AuthenticatedCalendarIndexRoute
   '/chats': typeof AuthenticatedChatsIndexRoute
+  '/coming-soon': typeof AuthenticatedComingSoonIndexRoute
+  '/connected-apps': typeof AuthenticatedConnectedAppsIndexRoute
+  '/crm': typeof AuthenticatedCrmIndexRoute
+  '/email': typeof AuthenticatedEmailIndexRoute
+  '/file-manager': typeof AuthenticatedFileManagerIndexRoute
+  '/form-elements': typeof AuthenticatedFormElementsIndexRoute
+  '/form-layouts': typeof AuthenticatedFormLayoutsIndexRoute
   '/help-center': typeof AuthenticatedHelpCenterIndexRoute
+  '/mail-success': typeof AuthenticatedMailSuccessIndexRoute
+  '/maintenance': typeof AuthenticatedMaintenanceIndexRoute
+  '/manage-team': typeof AuthenticatedManageTeamIndexRoute
+  '/marketing': typeof AuthenticatedMarketingIndexRoute
+  '/pricing-tables': typeof AuthenticatedPricingTablesIndexRoute
+  '/profile': typeof AuthenticatedProfileIndexRoute
+  '/saas': typeof AuthenticatedSaasIndexRoute
   '/settings/': typeof AuthenticatedSettingsIndexRoute
+  '/stocks': typeof AuthenticatedStocksIndexRoute
   '/tasks': typeof AuthenticatedTasksIndexRoute
+  '/teams': typeof AuthenticatedTeamsIndexRoute
+  '/terms-and-conditions': typeof AuthenticatedTermsAndConditionsIndexRoute
   '/users': typeof AuthenticatedUsersIndexRoute
+  '/charts/bar-charts': typeof AuthenticatedChartsBarChartsIndexRoute
+  '/charts/line-charts': typeof AuthenticatedChartsLineChartsIndexRoute
+  '/charts/pie-charts': typeof AuthenticatedChartsPieChartsIndexRoute
+  '/invoice/business': typeof AuthenticatedInvoiceBusinessIndexRoute
+  '/invoice/payment': typeof AuthenticatedInvoicePaymentIndexRoute
+  '/tables/basic-tables': typeof AuthenticatedTablesBasicTablesIndexRoute
+  '/tables/data-tables': typeof AuthenticatedTablesDataTablesIndexRoute
+  '/task/kanban': typeof AuthenticatedTaskKanbanIndexRoute
+  '/task/list': typeof AuthenticatedTaskListIndexRoute
+  '/ui-elements/accordion': typeof AuthenticatedUiElementsAccordionIndexRoute
+  '/ui-elements/alerts': typeof AuthenticatedUiElementsAlertsIndexRoute
+  '/ui-elements/avatars': typeof AuthenticatedUiElementsAvatarsIndexRoute
+  '/ui-elements/badges': typeof AuthenticatedUiElementsBadgesIndexRoute
+  '/ui-elements/breadcrumbs': typeof AuthenticatedUiElementsBreadcrumbsIndexRoute
+  '/ui-elements/buttons': typeof AuthenticatedUiElementsButtonsIndexRoute
+  '/ui-elements/cards': typeof AuthenticatedUiElementsCardsIndexRoute
+  '/ui-elements/carousel': typeof AuthenticatedUiElementsCarouselIndexRoute
+  '/ui-elements/dialogs': typeof AuthenticatedUiElementsDialogsIndexRoute
+  '/ui-elements/dropdowns': typeof AuthenticatedUiElementsDropdownsIndexRoute
+  '/ui-elements/pagination': typeof AuthenticatedUiElementsPaginationIndexRoute
+  '/ui-elements/popovers': typeof AuthenticatedUiElementsPopoversIndexRoute
+  '/ui-elements/progress': typeof AuthenticatedUiElementsProgressIndexRoute
+  '/ui-elements/tabs': typeof AuthenticatedUiElementsTabsIndexRoute
+  '/ui-elements/tooltips': typeof AuthenticatedUiElementsTooltipsIndexRoute
 }
 export interface FileRoutesByTo {
   '/clerk': typeof ClerkAuthenticatedRouteRouteWithChildren
@@ -239,12 +594,57 @@ export interface FileRoutesByTo {
   '/clerk/sign-in': typeof ClerkauthSignInRoute
   '/clerk/sign-up': typeof ClerkauthSignUpRoute
   '/clerk/user-management': typeof ClerkAuthenticatedUserManagementRoute
+  '/ai': typeof AuthenticatedAiIndexRoute
+  '/analytics': typeof AuthenticatedAnalyticsIndexRoute
   '/apps': typeof AuthenticatedAppsIndexRoute
+  '/billing-and-plan': typeof AuthenticatedBillingAndPlanIndexRoute
+  '/calendar': typeof AuthenticatedCalendarIndexRoute
   '/chats': typeof AuthenticatedChatsIndexRoute
+  '/coming-soon': typeof AuthenticatedComingSoonIndexRoute
+  '/connected-apps': typeof AuthenticatedConnectedAppsIndexRoute
+  '/crm': typeof AuthenticatedCrmIndexRoute
+  '/email': typeof AuthenticatedEmailIndexRoute
+  '/file-manager': typeof AuthenticatedFileManagerIndexRoute
+  '/form-elements': typeof AuthenticatedFormElementsIndexRoute
+  '/form-layouts': typeof AuthenticatedFormLayoutsIndexRoute
   '/help-center': typeof AuthenticatedHelpCenterIndexRoute
+  '/mail-success': typeof AuthenticatedMailSuccessIndexRoute
+  '/maintenance': typeof AuthenticatedMaintenanceIndexRoute
+  '/manage-team': typeof AuthenticatedManageTeamIndexRoute
+  '/marketing': typeof AuthenticatedMarketingIndexRoute
+  '/pricing-tables': typeof AuthenticatedPricingTablesIndexRoute
+  '/profile': typeof AuthenticatedProfileIndexRoute
+  '/saas': typeof AuthenticatedSaasIndexRoute
   '/settings': typeof AuthenticatedSettingsIndexRoute
+  '/stocks': typeof AuthenticatedStocksIndexRoute
   '/tasks': typeof AuthenticatedTasksIndexRoute
+  '/teams': typeof AuthenticatedTeamsIndexRoute
+  '/terms-and-conditions': typeof AuthenticatedTermsAndConditionsIndexRoute
   '/users': typeof AuthenticatedUsersIndexRoute
+  '/charts/bar-charts': typeof AuthenticatedChartsBarChartsIndexRoute
+  '/charts/line-charts': typeof AuthenticatedChartsLineChartsIndexRoute
+  '/charts/pie-charts': typeof AuthenticatedChartsPieChartsIndexRoute
+  '/invoice/business': typeof AuthenticatedInvoiceBusinessIndexRoute
+  '/invoice/payment': typeof AuthenticatedInvoicePaymentIndexRoute
+  '/tables/basic-tables': typeof AuthenticatedTablesBasicTablesIndexRoute
+  '/tables/data-tables': typeof AuthenticatedTablesDataTablesIndexRoute
+  '/task/kanban': typeof AuthenticatedTaskKanbanIndexRoute
+  '/task/list': typeof AuthenticatedTaskListIndexRoute
+  '/ui-elements/accordion': typeof AuthenticatedUiElementsAccordionIndexRoute
+  '/ui-elements/alerts': typeof AuthenticatedUiElementsAlertsIndexRoute
+  '/ui-elements/avatars': typeof AuthenticatedUiElementsAvatarsIndexRoute
+  '/ui-elements/badges': typeof AuthenticatedUiElementsBadgesIndexRoute
+  '/ui-elements/breadcrumbs': typeof AuthenticatedUiElementsBreadcrumbsIndexRoute
+  '/ui-elements/buttons': typeof AuthenticatedUiElementsButtonsIndexRoute
+  '/ui-elements/cards': typeof AuthenticatedUiElementsCardsIndexRoute
+  '/ui-elements/carousel': typeof AuthenticatedUiElementsCarouselIndexRoute
+  '/ui-elements/dialogs': typeof AuthenticatedUiElementsDialogsIndexRoute
+  '/ui-elements/dropdowns': typeof AuthenticatedUiElementsDropdownsIndexRoute
+  '/ui-elements/pagination': typeof AuthenticatedUiElementsPaginationIndexRoute
+  '/ui-elements/popovers': typeof AuthenticatedUiElementsPopoversIndexRoute
+  '/ui-elements/progress': typeof AuthenticatedUiElementsProgressIndexRoute
+  '/ui-elements/tabs': typeof AuthenticatedUiElementsTabsIndexRoute
+  '/ui-elements/tooltips': typeof AuthenticatedUiElementsTooltipsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -271,12 +671,57 @@ export interface FileRoutesById {
   '/clerk/(auth)/sign-in': typeof ClerkauthSignInRoute
   '/clerk/(auth)/sign-up': typeof ClerkauthSignUpRoute
   '/clerk/_authenticated/user-management': typeof ClerkAuthenticatedUserManagementRoute
+  '/_authenticated/ai/': typeof AuthenticatedAiIndexRoute
+  '/_authenticated/analytics/': typeof AuthenticatedAnalyticsIndexRoute
   '/_authenticated/apps/': typeof AuthenticatedAppsIndexRoute
+  '/_authenticated/billing-and-plan/': typeof AuthenticatedBillingAndPlanIndexRoute
+  '/_authenticated/calendar/': typeof AuthenticatedCalendarIndexRoute
   '/_authenticated/chats/': typeof AuthenticatedChatsIndexRoute
+  '/_authenticated/coming-soon/': typeof AuthenticatedComingSoonIndexRoute
+  '/_authenticated/connected-apps/': typeof AuthenticatedConnectedAppsIndexRoute
+  '/_authenticated/crm/': typeof AuthenticatedCrmIndexRoute
+  '/_authenticated/email/': typeof AuthenticatedEmailIndexRoute
+  '/_authenticated/file-manager/': typeof AuthenticatedFileManagerIndexRoute
+  '/_authenticated/form-elements/': typeof AuthenticatedFormElementsIndexRoute
+  '/_authenticated/form-layouts/': typeof AuthenticatedFormLayoutsIndexRoute
   '/_authenticated/help-center/': typeof AuthenticatedHelpCenterIndexRoute
+  '/_authenticated/mail-success/': typeof AuthenticatedMailSuccessIndexRoute
+  '/_authenticated/maintenance/': typeof AuthenticatedMaintenanceIndexRoute
+  '/_authenticated/manage-team/': typeof AuthenticatedManageTeamIndexRoute
+  '/_authenticated/marketing/': typeof AuthenticatedMarketingIndexRoute
+  '/_authenticated/pricing-tables/': typeof AuthenticatedPricingTablesIndexRoute
+  '/_authenticated/profile/': typeof AuthenticatedProfileIndexRoute
+  '/_authenticated/saas/': typeof AuthenticatedSaasIndexRoute
   '/_authenticated/settings/': typeof AuthenticatedSettingsIndexRoute
+  '/_authenticated/stocks/': typeof AuthenticatedStocksIndexRoute
   '/_authenticated/tasks/': typeof AuthenticatedTasksIndexRoute
+  '/_authenticated/teams/': typeof AuthenticatedTeamsIndexRoute
+  '/_authenticated/terms-and-conditions/': typeof AuthenticatedTermsAndConditionsIndexRoute
   '/_authenticated/users/': typeof AuthenticatedUsersIndexRoute
+  '/_authenticated/charts/bar-charts/': typeof AuthenticatedChartsBarChartsIndexRoute
+  '/_authenticated/charts/line-charts/': typeof AuthenticatedChartsLineChartsIndexRoute
+  '/_authenticated/charts/pie-charts/': typeof AuthenticatedChartsPieChartsIndexRoute
+  '/_authenticated/invoice/business/': typeof AuthenticatedInvoiceBusinessIndexRoute
+  '/_authenticated/invoice/payment/': typeof AuthenticatedInvoicePaymentIndexRoute
+  '/_authenticated/tables/basic-tables/': typeof AuthenticatedTablesBasicTablesIndexRoute
+  '/_authenticated/tables/data-tables/': typeof AuthenticatedTablesDataTablesIndexRoute
+  '/_authenticated/task/kanban/': typeof AuthenticatedTaskKanbanIndexRoute
+  '/_authenticated/task/list/': typeof AuthenticatedTaskListIndexRoute
+  '/_authenticated/ui-elements/accordion/': typeof AuthenticatedUiElementsAccordionIndexRoute
+  '/_authenticated/ui-elements/alerts/': typeof AuthenticatedUiElementsAlertsIndexRoute
+  '/_authenticated/ui-elements/avatars/': typeof AuthenticatedUiElementsAvatarsIndexRoute
+  '/_authenticated/ui-elements/badges/': typeof AuthenticatedUiElementsBadgesIndexRoute
+  '/_authenticated/ui-elements/breadcrumbs/': typeof AuthenticatedUiElementsBreadcrumbsIndexRoute
+  '/_authenticated/ui-elements/buttons/': typeof AuthenticatedUiElementsButtonsIndexRoute
+  '/_authenticated/ui-elements/cards/': typeof AuthenticatedUiElementsCardsIndexRoute
+  '/_authenticated/ui-elements/carousel/': typeof AuthenticatedUiElementsCarouselIndexRoute
+  '/_authenticated/ui-elements/dialogs/': typeof AuthenticatedUiElementsDialogsIndexRoute
+  '/_authenticated/ui-elements/dropdowns/': typeof AuthenticatedUiElementsDropdownsIndexRoute
+  '/_authenticated/ui-elements/pagination/': typeof AuthenticatedUiElementsPaginationIndexRoute
+  '/_authenticated/ui-elements/popovers/': typeof AuthenticatedUiElementsPopoversIndexRoute
+  '/_authenticated/ui-elements/progress/': typeof AuthenticatedUiElementsProgressIndexRoute
+  '/_authenticated/ui-elements/tabs/': typeof AuthenticatedUiElementsTabsIndexRoute
+  '/_authenticated/ui-elements/tooltips/': typeof AuthenticatedUiElementsTooltipsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -302,12 +747,57 @@ export interface FileRouteTypes {
     | '/clerk/sign-in'
     | '/clerk/sign-up'
     | '/clerk/user-management'
+    | '/ai'
+    | '/analytics'
     | '/apps'
+    | '/billing-and-plan'
+    | '/calendar'
     | '/chats'
+    | '/coming-soon'
+    | '/connected-apps'
+    | '/crm'
+    | '/email'
+    | '/file-manager'
+    | '/form-elements'
+    | '/form-layouts'
     | '/help-center'
+    | '/mail-success'
+    | '/maintenance'
+    | '/manage-team'
+    | '/marketing'
+    | '/pricing-tables'
+    | '/profile'
+    | '/saas'
     | '/settings/'
+    | '/stocks'
     | '/tasks'
+    | '/teams'
+    | '/terms-and-conditions'
     | '/users'
+    | '/charts/bar-charts'
+    | '/charts/line-charts'
+    | '/charts/pie-charts'
+    | '/invoice/business'
+    | '/invoice/payment'
+    | '/tables/basic-tables'
+    | '/tables/data-tables'
+    | '/task/kanban'
+    | '/task/list'
+    | '/ui-elements/accordion'
+    | '/ui-elements/alerts'
+    | '/ui-elements/avatars'
+    | '/ui-elements/badges'
+    | '/ui-elements/breadcrumbs'
+    | '/ui-elements/buttons'
+    | '/ui-elements/cards'
+    | '/ui-elements/carousel'
+    | '/ui-elements/dialogs'
+    | '/ui-elements/dropdowns'
+    | '/ui-elements/pagination'
+    | '/ui-elements/popovers'
+    | '/ui-elements/progress'
+    | '/ui-elements/tabs'
+    | '/ui-elements/tooltips'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/clerk'
@@ -329,12 +819,57 @@ export interface FileRouteTypes {
     | '/clerk/sign-in'
     | '/clerk/sign-up'
     | '/clerk/user-management'
+    | '/ai'
+    | '/analytics'
     | '/apps'
+    | '/billing-and-plan'
+    | '/calendar'
     | '/chats'
+    | '/coming-soon'
+    | '/connected-apps'
+    | '/crm'
+    | '/email'
+    | '/file-manager'
+    | '/form-elements'
+    | '/form-layouts'
     | '/help-center'
+    | '/mail-success'
+    | '/maintenance'
+    | '/manage-team'
+    | '/marketing'
+    | '/pricing-tables'
+    | '/profile'
+    | '/saas'
     | '/settings'
+    | '/stocks'
     | '/tasks'
+    | '/teams'
+    | '/terms-and-conditions'
     | '/users'
+    | '/charts/bar-charts'
+    | '/charts/line-charts'
+    | '/charts/pie-charts'
+    | '/invoice/business'
+    | '/invoice/payment'
+    | '/tables/basic-tables'
+    | '/tables/data-tables'
+    | '/task/kanban'
+    | '/task/list'
+    | '/ui-elements/accordion'
+    | '/ui-elements/alerts'
+    | '/ui-elements/avatars'
+    | '/ui-elements/badges'
+    | '/ui-elements/breadcrumbs'
+    | '/ui-elements/buttons'
+    | '/ui-elements/cards'
+    | '/ui-elements/carousel'
+    | '/ui-elements/dialogs'
+    | '/ui-elements/dropdowns'
+    | '/ui-elements/pagination'
+    | '/ui-elements/popovers'
+    | '/ui-elements/progress'
+    | '/ui-elements/tabs'
+    | '/ui-elements/tooltips'
   id:
     | '__root__'
     | '/_authenticated'
@@ -360,12 +895,57 @@ export interface FileRouteTypes {
     | '/clerk/(auth)/sign-in'
     | '/clerk/(auth)/sign-up'
     | '/clerk/_authenticated/user-management'
+    | '/_authenticated/ai/'
+    | '/_authenticated/analytics/'
     | '/_authenticated/apps/'
+    | '/_authenticated/billing-and-plan/'
+    | '/_authenticated/calendar/'
     | '/_authenticated/chats/'
+    | '/_authenticated/coming-soon/'
+    | '/_authenticated/connected-apps/'
+    | '/_authenticated/crm/'
+    | '/_authenticated/email/'
+    | '/_authenticated/file-manager/'
+    | '/_authenticated/form-elements/'
+    | '/_authenticated/form-layouts/'
     | '/_authenticated/help-center/'
+    | '/_authenticated/mail-success/'
+    | '/_authenticated/maintenance/'
+    | '/_authenticated/manage-team/'
+    | '/_authenticated/marketing/'
+    | '/_authenticated/pricing-tables/'
+    | '/_authenticated/profile/'
+    | '/_authenticated/saas/'
     | '/_authenticated/settings/'
+    | '/_authenticated/stocks/'
     | '/_authenticated/tasks/'
+    | '/_authenticated/teams/'
+    | '/_authenticated/terms-and-conditions/'
     | '/_authenticated/users/'
+    | '/_authenticated/charts/bar-charts/'
+    | '/_authenticated/charts/line-charts/'
+    | '/_authenticated/charts/pie-charts/'
+    | '/_authenticated/invoice/business/'
+    | '/_authenticated/invoice/payment/'
+    | '/_authenticated/tables/basic-tables/'
+    | '/_authenticated/tables/data-tables/'
+    | '/_authenticated/task/kanban/'
+    | '/_authenticated/task/list/'
+    | '/_authenticated/ui-elements/accordion/'
+    | '/_authenticated/ui-elements/alerts/'
+    | '/_authenticated/ui-elements/avatars/'
+    | '/_authenticated/ui-elements/badges/'
+    | '/_authenticated/ui-elements/breadcrumbs/'
+    | '/_authenticated/ui-elements/buttons/'
+    | '/_authenticated/ui-elements/cards/'
+    | '/_authenticated/ui-elements/carousel/'
+    | '/_authenticated/ui-elements/dialogs/'
+    | '/_authenticated/ui-elements/dropdowns/'
+    | '/_authenticated/ui-elements/pagination/'
+    | '/_authenticated/ui-elements/popovers/'
+    | '/_authenticated/ui-elements/progress/'
+    | '/_authenticated/ui-elements/tabs/'
+    | '/_authenticated/ui-elements/tooltips/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -504,11 +1084,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedUsersIndexRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/terms-and-conditions/': {
+      id: '/_authenticated/terms-and-conditions/'
+      path: '/terms-and-conditions'
+      fullPath: '/terms-and-conditions'
+      preLoaderRoute: typeof AuthenticatedTermsAndConditionsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/teams/': {
+      id: '/_authenticated/teams/'
+      path: '/teams'
+      fullPath: '/teams'
+      preLoaderRoute: typeof AuthenticatedTeamsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/tasks/': {
       id: '/_authenticated/tasks/'
       path: '/tasks'
       fullPath: '/tasks'
       preLoaderRoute: typeof AuthenticatedTasksIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/stocks/': {
+      id: '/_authenticated/stocks/'
+      path: '/stocks'
+      fullPath: '/stocks'
+      preLoaderRoute: typeof AuthenticatedStocksIndexRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/settings/': {
@@ -518,11 +1119,109 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedSettingsIndexRouteImport
       parentRoute: typeof AuthenticatedSettingsRouteRoute
     }
+    '/_authenticated/saas/': {
+      id: '/_authenticated/saas/'
+      path: '/saas'
+      fullPath: '/saas'
+      preLoaderRoute: typeof AuthenticatedSaasIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/profile/': {
+      id: '/_authenticated/profile/'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof AuthenticatedProfileIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/pricing-tables/': {
+      id: '/_authenticated/pricing-tables/'
+      path: '/pricing-tables'
+      fullPath: '/pricing-tables'
+      preLoaderRoute: typeof AuthenticatedPricingTablesIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/marketing/': {
+      id: '/_authenticated/marketing/'
+      path: '/marketing'
+      fullPath: '/marketing'
+      preLoaderRoute: typeof AuthenticatedMarketingIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/manage-team/': {
+      id: '/_authenticated/manage-team/'
+      path: '/manage-team'
+      fullPath: '/manage-team'
+      preLoaderRoute: typeof AuthenticatedManageTeamIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/maintenance/': {
+      id: '/_authenticated/maintenance/'
+      path: '/maintenance'
+      fullPath: '/maintenance'
+      preLoaderRoute: typeof AuthenticatedMaintenanceIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/mail-success/': {
+      id: '/_authenticated/mail-success/'
+      path: '/mail-success'
+      fullPath: '/mail-success'
+      preLoaderRoute: typeof AuthenticatedMailSuccessIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/help-center/': {
       id: '/_authenticated/help-center/'
       path: '/help-center'
       fullPath: '/help-center'
       preLoaderRoute: typeof AuthenticatedHelpCenterIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/form-layouts/': {
+      id: '/_authenticated/form-layouts/'
+      path: '/form-layouts'
+      fullPath: '/form-layouts'
+      preLoaderRoute: typeof AuthenticatedFormLayoutsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/form-elements/': {
+      id: '/_authenticated/form-elements/'
+      path: '/form-elements'
+      fullPath: '/form-elements'
+      preLoaderRoute: typeof AuthenticatedFormElementsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/file-manager/': {
+      id: '/_authenticated/file-manager/'
+      path: '/file-manager'
+      fullPath: '/file-manager'
+      preLoaderRoute: typeof AuthenticatedFileManagerIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/email/': {
+      id: '/_authenticated/email/'
+      path: '/email'
+      fullPath: '/email'
+      preLoaderRoute: typeof AuthenticatedEmailIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/crm/': {
+      id: '/_authenticated/crm/'
+      path: '/crm'
+      fullPath: '/crm'
+      preLoaderRoute: typeof AuthenticatedCrmIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/connected-apps/': {
+      id: '/_authenticated/connected-apps/'
+      path: '/connected-apps'
+      fullPath: '/connected-apps'
+      preLoaderRoute: typeof AuthenticatedConnectedAppsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/coming-soon/': {
+      id: '/_authenticated/coming-soon/'
+      path: '/coming-soon'
+      fullPath: '/coming-soon'
+      preLoaderRoute: typeof AuthenticatedComingSoonIndexRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/chats/': {
@@ -532,11 +1231,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedChatsIndexRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
+    '/_authenticated/calendar/': {
+      id: '/_authenticated/calendar/'
+      path: '/calendar'
+      fullPath: '/calendar'
+      preLoaderRoute: typeof AuthenticatedCalendarIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/billing-and-plan/': {
+      id: '/_authenticated/billing-and-plan/'
+      path: '/billing-and-plan'
+      fullPath: '/billing-and-plan'
+      preLoaderRoute: typeof AuthenticatedBillingAndPlanIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/apps/': {
       id: '/_authenticated/apps/'
       path: '/apps'
       fullPath: '/apps'
       preLoaderRoute: typeof AuthenticatedAppsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/analytics/': {
+      id: '/_authenticated/analytics/'
+      path: '/analytics'
+      fullPath: '/analytics'
+      preLoaderRoute: typeof AuthenticatedAnalyticsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ai/': {
+      id: '/_authenticated/ai/'
+      path: '/ai'
+      fullPath: '/ai'
+      preLoaderRoute: typeof AuthenticatedAiIndexRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/clerk/_authenticated/user-management': {
@@ -588,6 +1315,174 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedSettingsAccountRouteImport
       parentRoute: typeof AuthenticatedSettingsRouteRoute
     }
+    '/_authenticated/ui-elements/tooltips/': {
+      id: '/_authenticated/ui-elements/tooltips/'
+      path: '/ui-elements/tooltips'
+      fullPath: '/ui-elements/tooltips'
+      preLoaderRoute: typeof AuthenticatedUiElementsTooltipsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/tabs/': {
+      id: '/_authenticated/ui-elements/tabs/'
+      path: '/ui-elements/tabs'
+      fullPath: '/ui-elements/tabs'
+      preLoaderRoute: typeof AuthenticatedUiElementsTabsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/progress/': {
+      id: '/_authenticated/ui-elements/progress/'
+      path: '/ui-elements/progress'
+      fullPath: '/ui-elements/progress'
+      preLoaderRoute: typeof AuthenticatedUiElementsProgressIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/popovers/': {
+      id: '/_authenticated/ui-elements/popovers/'
+      path: '/ui-elements/popovers'
+      fullPath: '/ui-elements/popovers'
+      preLoaderRoute: typeof AuthenticatedUiElementsPopoversIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/pagination/': {
+      id: '/_authenticated/ui-elements/pagination/'
+      path: '/ui-elements/pagination'
+      fullPath: '/ui-elements/pagination'
+      preLoaderRoute: typeof AuthenticatedUiElementsPaginationIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/dropdowns/': {
+      id: '/_authenticated/ui-elements/dropdowns/'
+      path: '/ui-elements/dropdowns'
+      fullPath: '/ui-elements/dropdowns'
+      preLoaderRoute: typeof AuthenticatedUiElementsDropdownsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/dialogs/': {
+      id: '/_authenticated/ui-elements/dialogs/'
+      path: '/ui-elements/dialogs'
+      fullPath: '/ui-elements/dialogs'
+      preLoaderRoute: typeof AuthenticatedUiElementsDialogsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/carousel/': {
+      id: '/_authenticated/ui-elements/carousel/'
+      path: '/ui-elements/carousel'
+      fullPath: '/ui-elements/carousel'
+      preLoaderRoute: typeof AuthenticatedUiElementsCarouselIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/cards/': {
+      id: '/_authenticated/ui-elements/cards/'
+      path: '/ui-elements/cards'
+      fullPath: '/ui-elements/cards'
+      preLoaderRoute: typeof AuthenticatedUiElementsCardsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/buttons/': {
+      id: '/_authenticated/ui-elements/buttons/'
+      path: '/ui-elements/buttons'
+      fullPath: '/ui-elements/buttons'
+      preLoaderRoute: typeof AuthenticatedUiElementsButtonsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/breadcrumbs/': {
+      id: '/_authenticated/ui-elements/breadcrumbs/'
+      path: '/ui-elements/breadcrumbs'
+      fullPath: '/ui-elements/breadcrumbs'
+      preLoaderRoute: typeof AuthenticatedUiElementsBreadcrumbsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/badges/': {
+      id: '/_authenticated/ui-elements/badges/'
+      path: '/ui-elements/badges'
+      fullPath: '/ui-elements/badges'
+      preLoaderRoute: typeof AuthenticatedUiElementsBadgesIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/avatars/': {
+      id: '/_authenticated/ui-elements/avatars/'
+      path: '/ui-elements/avatars'
+      fullPath: '/ui-elements/avatars'
+      preLoaderRoute: typeof AuthenticatedUiElementsAvatarsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/alerts/': {
+      id: '/_authenticated/ui-elements/alerts/'
+      path: '/ui-elements/alerts'
+      fullPath: '/ui-elements/alerts'
+      preLoaderRoute: typeof AuthenticatedUiElementsAlertsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/ui-elements/accordion/': {
+      id: '/_authenticated/ui-elements/accordion/'
+      path: '/ui-elements/accordion'
+      fullPath: '/ui-elements/accordion'
+      preLoaderRoute: typeof AuthenticatedUiElementsAccordionIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/task/list/': {
+      id: '/_authenticated/task/list/'
+      path: '/task/list'
+      fullPath: '/task/list'
+      preLoaderRoute: typeof AuthenticatedTaskListIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/task/kanban/': {
+      id: '/_authenticated/task/kanban/'
+      path: '/task/kanban'
+      fullPath: '/task/kanban'
+      preLoaderRoute: typeof AuthenticatedTaskKanbanIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/tables/data-tables/': {
+      id: '/_authenticated/tables/data-tables/'
+      path: '/tables/data-tables'
+      fullPath: '/tables/data-tables'
+      preLoaderRoute: typeof AuthenticatedTablesDataTablesIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/tables/basic-tables/': {
+      id: '/_authenticated/tables/basic-tables/'
+      path: '/tables/basic-tables'
+      fullPath: '/tables/basic-tables'
+      preLoaderRoute: typeof AuthenticatedTablesBasicTablesIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/invoice/payment/': {
+      id: '/_authenticated/invoice/payment/'
+      path: '/invoice/payment'
+      fullPath: '/invoice/payment'
+      preLoaderRoute: typeof AuthenticatedInvoicePaymentIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/invoice/business/': {
+      id: '/_authenticated/invoice/business/'
+      path: '/invoice/business'
+      fullPath: '/invoice/business'
+      preLoaderRoute: typeof AuthenticatedInvoiceBusinessIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/charts/pie-charts/': {
+      id: '/_authenticated/charts/pie-charts/'
+      path: '/charts/pie-charts'
+      fullPath: '/charts/pie-charts'
+      preLoaderRoute: typeof AuthenticatedChartsPieChartsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/charts/line-charts/': {
+      id: '/_authenticated/charts/line-charts/'
+      path: '/charts/line-charts'
+      fullPath: '/charts/line-charts'
+      preLoaderRoute: typeof AuthenticatedChartsLineChartsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/charts/bar-charts/': {
+      id: '/_authenticated/charts/bar-charts/'
+      path: '/charts/bar-charts'
+      fullPath: '/charts/bar-charts'
+      preLoaderRoute: typeof AuthenticatedChartsBarChartsIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
   }
 }
 
@@ -617,21 +1512,132 @@ const AuthenticatedSettingsRouteRouteWithChildren =
 interface AuthenticatedRouteRouteChildren {
   AuthenticatedSettingsRouteRoute: typeof AuthenticatedSettingsRouteRouteWithChildren
   AuthenticatedIndexRoute: typeof AuthenticatedIndexRoute
+  AuthenticatedAiIndexRoute: typeof AuthenticatedAiIndexRoute
+  AuthenticatedAnalyticsIndexRoute: typeof AuthenticatedAnalyticsIndexRoute
   AuthenticatedAppsIndexRoute: typeof AuthenticatedAppsIndexRoute
+  AuthenticatedBillingAndPlanIndexRoute: typeof AuthenticatedBillingAndPlanIndexRoute
+  AuthenticatedCalendarIndexRoute: typeof AuthenticatedCalendarIndexRoute
   AuthenticatedChatsIndexRoute: typeof AuthenticatedChatsIndexRoute
+  AuthenticatedComingSoonIndexRoute: typeof AuthenticatedComingSoonIndexRoute
+  AuthenticatedConnectedAppsIndexRoute: typeof AuthenticatedConnectedAppsIndexRoute
+  AuthenticatedCrmIndexRoute: typeof AuthenticatedCrmIndexRoute
+  AuthenticatedEmailIndexRoute: typeof AuthenticatedEmailIndexRoute
+  AuthenticatedFileManagerIndexRoute: typeof AuthenticatedFileManagerIndexRoute
+  AuthenticatedFormElementsIndexRoute: typeof AuthenticatedFormElementsIndexRoute
+  AuthenticatedFormLayoutsIndexRoute: typeof AuthenticatedFormLayoutsIndexRoute
   AuthenticatedHelpCenterIndexRoute: typeof AuthenticatedHelpCenterIndexRoute
+  AuthenticatedMailSuccessIndexRoute: typeof AuthenticatedMailSuccessIndexRoute
+  AuthenticatedMaintenanceIndexRoute: typeof AuthenticatedMaintenanceIndexRoute
+  AuthenticatedManageTeamIndexRoute: typeof AuthenticatedManageTeamIndexRoute
+  AuthenticatedMarketingIndexRoute: typeof AuthenticatedMarketingIndexRoute
+  AuthenticatedPricingTablesIndexRoute: typeof AuthenticatedPricingTablesIndexRoute
+  AuthenticatedProfileIndexRoute: typeof AuthenticatedProfileIndexRoute
+  AuthenticatedSaasIndexRoute: typeof AuthenticatedSaasIndexRoute
+  AuthenticatedStocksIndexRoute: typeof AuthenticatedStocksIndexRoute
   AuthenticatedTasksIndexRoute: typeof AuthenticatedTasksIndexRoute
+  AuthenticatedTeamsIndexRoute: typeof AuthenticatedTeamsIndexRoute
+  AuthenticatedTermsAndConditionsIndexRoute: typeof AuthenticatedTermsAndConditionsIndexRoute
   AuthenticatedUsersIndexRoute: typeof AuthenticatedUsersIndexRoute
+  AuthenticatedChartsBarChartsIndexRoute: typeof AuthenticatedChartsBarChartsIndexRoute
+  AuthenticatedChartsLineChartsIndexRoute: typeof AuthenticatedChartsLineChartsIndexRoute
+  AuthenticatedChartsPieChartsIndexRoute: typeof AuthenticatedChartsPieChartsIndexRoute
+  AuthenticatedInvoiceBusinessIndexRoute: typeof AuthenticatedInvoiceBusinessIndexRoute
+  AuthenticatedInvoicePaymentIndexRoute: typeof AuthenticatedInvoicePaymentIndexRoute
+  AuthenticatedTablesBasicTablesIndexRoute: typeof AuthenticatedTablesBasicTablesIndexRoute
+  AuthenticatedTablesDataTablesIndexRoute: typeof AuthenticatedTablesDataTablesIndexRoute
+  AuthenticatedTaskKanbanIndexRoute: typeof AuthenticatedTaskKanbanIndexRoute
+  AuthenticatedTaskListIndexRoute: typeof AuthenticatedTaskListIndexRoute
+  AuthenticatedUiElementsAccordionIndexRoute: typeof AuthenticatedUiElementsAccordionIndexRoute
+  AuthenticatedUiElementsAlertsIndexRoute: typeof AuthenticatedUiElementsAlertsIndexRoute
+  AuthenticatedUiElementsAvatarsIndexRoute: typeof AuthenticatedUiElementsAvatarsIndexRoute
+  AuthenticatedUiElementsBadgesIndexRoute: typeof AuthenticatedUiElementsBadgesIndexRoute
+  AuthenticatedUiElementsBreadcrumbsIndexRoute: typeof AuthenticatedUiElementsBreadcrumbsIndexRoute
+  AuthenticatedUiElementsButtonsIndexRoute: typeof AuthenticatedUiElementsButtonsIndexRoute
+  AuthenticatedUiElementsCardsIndexRoute: typeof AuthenticatedUiElementsCardsIndexRoute
+  AuthenticatedUiElementsCarouselIndexRoute: typeof AuthenticatedUiElementsCarouselIndexRoute
+  AuthenticatedUiElementsDialogsIndexRoute: typeof AuthenticatedUiElementsDialogsIndexRoute
+  AuthenticatedUiElementsDropdownsIndexRoute: typeof AuthenticatedUiElementsDropdownsIndexRoute
+  AuthenticatedUiElementsPaginationIndexRoute: typeof AuthenticatedUiElementsPaginationIndexRoute
+  AuthenticatedUiElementsPopoversIndexRoute: typeof AuthenticatedUiElementsPopoversIndexRoute
+  AuthenticatedUiElementsProgressIndexRoute: typeof AuthenticatedUiElementsProgressIndexRoute
+  AuthenticatedUiElementsTabsIndexRoute: typeof AuthenticatedUiElementsTabsIndexRoute
+  AuthenticatedUiElementsTooltipsIndexRoute: typeof AuthenticatedUiElementsTooltipsIndexRoute
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedSettingsRouteRoute: AuthenticatedSettingsRouteRouteWithChildren,
   AuthenticatedIndexRoute: AuthenticatedIndexRoute,
+  AuthenticatedAiIndexRoute: AuthenticatedAiIndexRoute,
+  AuthenticatedAnalyticsIndexRoute: AuthenticatedAnalyticsIndexRoute,
   AuthenticatedAppsIndexRoute: AuthenticatedAppsIndexRoute,
+  AuthenticatedBillingAndPlanIndexRoute: AuthenticatedBillingAndPlanIndexRoute,
+  AuthenticatedCalendarIndexRoute: AuthenticatedCalendarIndexRoute,
   AuthenticatedChatsIndexRoute: AuthenticatedChatsIndexRoute,
+  AuthenticatedComingSoonIndexRoute: AuthenticatedComingSoonIndexRoute,
+  AuthenticatedConnectedAppsIndexRoute: AuthenticatedConnectedAppsIndexRoute,
+  AuthenticatedCrmIndexRoute: AuthenticatedCrmIndexRoute,
+  AuthenticatedEmailIndexRoute: AuthenticatedEmailIndexRoute,
+  AuthenticatedFileManagerIndexRoute: AuthenticatedFileManagerIndexRoute,
+  AuthenticatedFormElementsIndexRoute: AuthenticatedFormElementsIndexRoute,
+  AuthenticatedFormLayoutsIndexRoute: AuthenticatedFormLayoutsIndexRoute,
   AuthenticatedHelpCenterIndexRoute: AuthenticatedHelpCenterIndexRoute,
+  AuthenticatedMailSuccessIndexRoute: AuthenticatedMailSuccessIndexRoute,
+  AuthenticatedMaintenanceIndexRoute: AuthenticatedMaintenanceIndexRoute,
+  AuthenticatedManageTeamIndexRoute: AuthenticatedManageTeamIndexRoute,
+  AuthenticatedMarketingIndexRoute: AuthenticatedMarketingIndexRoute,
+  AuthenticatedPricingTablesIndexRoute: AuthenticatedPricingTablesIndexRoute,
+  AuthenticatedProfileIndexRoute: AuthenticatedProfileIndexRoute,
+  AuthenticatedSaasIndexRoute: AuthenticatedSaasIndexRoute,
+  AuthenticatedStocksIndexRoute: AuthenticatedStocksIndexRoute,
   AuthenticatedTasksIndexRoute: AuthenticatedTasksIndexRoute,
+  AuthenticatedTeamsIndexRoute: AuthenticatedTeamsIndexRoute,
+  AuthenticatedTermsAndConditionsIndexRoute:
+    AuthenticatedTermsAndConditionsIndexRoute,
   AuthenticatedUsersIndexRoute: AuthenticatedUsersIndexRoute,
+  AuthenticatedChartsBarChartsIndexRoute:
+    AuthenticatedChartsBarChartsIndexRoute,
+  AuthenticatedChartsLineChartsIndexRoute:
+    AuthenticatedChartsLineChartsIndexRoute,
+  AuthenticatedChartsPieChartsIndexRoute:
+    AuthenticatedChartsPieChartsIndexRoute,
+  AuthenticatedInvoiceBusinessIndexRoute:
+    AuthenticatedInvoiceBusinessIndexRoute,
+  AuthenticatedInvoicePaymentIndexRoute: AuthenticatedInvoicePaymentIndexRoute,
+  AuthenticatedTablesBasicTablesIndexRoute:
+    AuthenticatedTablesBasicTablesIndexRoute,
+  AuthenticatedTablesDataTablesIndexRoute:
+    AuthenticatedTablesDataTablesIndexRoute,
+  AuthenticatedTaskKanbanIndexRoute: AuthenticatedTaskKanbanIndexRoute,
+  AuthenticatedTaskListIndexRoute: AuthenticatedTaskListIndexRoute,
+  AuthenticatedUiElementsAccordionIndexRoute:
+    AuthenticatedUiElementsAccordionIndexRoute,
+  AuthenticatedUiElementsAlertsIndexRoute:
+    AuthenticatedUiElementsAlertsIndexRoute,
+  AuthenticatedUiElementsAvatarsIndexRoute:
+    AuthenticatedUiElementsAvatarsIndexRoute,
+  AuthenticatedUiElementsBadgesIndexRoute:
+    AuthenticatedUiElementsBadgesIndexRoute,
+  AuthenticatedUiElementsBreadcrumbsIndexRoute:
+    AuthenticatedUiElementsBreadcrumbsIndexRoute,
+  AuthenticatedUiElementsButtonsIndexRoute:
+    AuthenticatedUiElementsButtonsIndexRoute,
+  AuthenticatedUiElementsCardsIndexRoute:
+    AuthenticatedUiElementsCardsIndexRoute,
+  AuthenticatedUiElementsCarouselIndexRoute:
+    AuthenticatedUiElementsCarouselIndexRoute,
+  AuthenticatedUiElementsDialogsIndexRoute:
+    AuthenticatedUiElementsDialogsIndexRoute,
+  AuthenticatedUiElementsDropdownsIndexRoute:
+    AuthenticatedUiElementsDropdownsIndexRoute,
+  AuthenticatedUiElementsPaginationIndexRoute:
+    AuthenticatedUiElementsPaginationIndexRoute,
+  AuthenticatedUiElementsPopoversIndexRoute:
+    AuthenticatedUiElementsPopoversIndexRoute,
+  AuthenticatedUiElementsProgressIndexRoute:
+    AuthenticatedUiElementsProgressIndexRoute,
+  AuthenticatedUiElementsTabsIndexRoute: AuthenticatedUiElementsTabsIndexRoute,
+  AuthenticatedUiElementsTooltipsIndexRoute:
+    AuthenticatedUiElementsTooltipsIndexRoute,
 }
 
 const AuthenticatedRouteRouteWithChildren =
